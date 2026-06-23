@@ -1,0 +1,13 @@
+[project]
+name = "braintrance_share"
+version = "0.1.0"
+description = "Share the current LichtFeld scene to Braintrance.net, choose privacy settings, and open a short link on any device."
+authors = [{ name = "Braintrance" }]
+
+[tool.lichtfeld]
+display_name = "*Share to Braintrance"
+auto_start = true
+hot_reload = true
+plugin_api = ">=1,<2"
+lichtfeld_version = ">=0.4.2"
+required_features = []
