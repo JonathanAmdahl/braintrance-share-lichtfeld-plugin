@@ -4,6 +4,8 @@ Braintrance Share exports the current visible LichtFeld splat scene to a tempora
 
 The local server binds to `127.0.0.1` on an operating-system-assigned free port, so it will not conflict with an existing localhost service on a fixed port.
 
+![Braintrance Share in the LichtFeld Studio plugin marketplace](docs/marketplace-card.png)
+
 ## Features
 
 - Adds a Share tab inside LichtFeld Studio.
