@@ -19,7 +19,7 @@ The local server binds to `127.0.0.1` on an operating-system-assigned free port,
 In LichtFeld Studio, open the plugin marketplace and install:
 
 ```text
-https://github.com/JonathanAmdahl/braintrance-share-lichtfeld-plugin
+https://github.com/braintrance-net/braintrance-share-lichtfeld-plugin
 ```
 
 The plugin has no Python package dependencies beyond LichtFeld Studio's plugin runtime.
