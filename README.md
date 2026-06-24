@@ -2,6 +2,8 @@
 
 Braintrance Share exports the current visible LichtFeld splat scene to a temporary PLY file, serves it from a one-time localhost URL, and opens Braintrance upload with that URL as a handoff parameter.
 
+<img src="docs/share-panel.png" alt="Share to Braintrance panel in LichtFeld Studio" width="360" />
+
 The local server binds to `127.0.0.1` on an operating-system-assigned free port, so it will not conflict with an existing localhost service on a fixed port.
 
 ![Braintrance Share in the LichtFeld Studio plugin marketplace](docs/marketplace-card.png)
